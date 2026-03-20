@@ -1,0 +1,17 @@
+import './App.css'
+import '../components/header/Header'
+import Header from '../components/header/Header'
+import Main from '../components/main/Main'
+
+
+function App() {
+
+  return (
+    < >
+    <Header />
+    <Main />
+    </>
+  );
+}
+
+export default App;

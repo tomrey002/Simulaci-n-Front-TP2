@@ -1,0 +1,137 @@
+let data =   [
+//  { "binStart": 0, "binEnd": 10, "freq": 12 },
+//  { "binStart": 10, "binEnd": 20, "freq": 50 },
+//  { "binStart": 20, "binEnd": 30, "freq": 18 },
+//  { "binStart": 30, "binEnd": 40, "freq": 7 }
+// ]
+
+//   const data = [
+//  { "binStart": 10, "binEnd": 20, "freq": 12 },
+//  { "binStart": 20, "binEnd": 30, "freq": 50 },
+//  { "binStart": 30, "binEnd": 40, "freq": 18 },
+//  { "binStart": 40, "binEnd": 50, "freq": 7 }
+// ]
+  // const 
+  
+//   const data = [
+//     {
+//         "binStart": -9.5,
+//         "binEnd": -8.0,
+//         "freq": 8
+//     },
+//     {
+//         "binStart": -8.0,
+//         "binEnd": -6.5,
+//         "freq": 14
+//     },
+//     {
+//         "binStart": -6.5,
+//         "binEnd": -5.0,
+//         "freq": 22
+//     },
+//     {
+//         "binStart": -5.0,
+//         "binEnd": -3.5,
+//         "freq": 31
+//     },
+//     {
+//         "binStart": -3.5,
+//         "binEnd": -2.0,
+//         "freq": 19
+//     },
+//     {
+//         "binStart": -2.0,
+//         "binEnd": -1.0,
+//         "freq": 11
+//     }
+// ]
+
+    const data = [
+    {
+        "binStart": -6.0,
+        "binEnd": -4.0,
+        "freq": 10
+    },
+    {
+        "binStart": -4.0,
+        "binEnd": -2.0,
+        "freq": 18
+    },
+    {
+        "binStart": -2.0,
+        "binEnd": -0.5,
+        "freq": 25
+    },
+    {
+        "binStart": -0.5,
+        "binEnd": 1.0,
+        "freq": 40
+    },
+    {
+        "binStart": 1.0,
+        "binEnd": 3.0,
+        "freq": 33
+    },
+    {
+        "binStart": 3.0,
+        "binEnd": 5.0,
+        "freq": 21
+    },
+    {
+        "binStart": 5.0,
+        "binEnd": 7.0,
+        "freq": 12
+    }
+]
+data = [
+        {
+            "binEnd": 1.0352,
+            "binStart": 0.0539,
+            "freq": 12
+        },
+        {
+            "binEnd": 2.0164,
+            "binStart": 1.0352,
+            "freq": 11
+        },
+        {
+            "binEnd": 2.9977,
+            "binStart": 2.0164,
+            "freq": 22
+        },
+        {
+            "binEnd": 3.9789,
+            "binStart": 2.9977,
+            "freq": 44
+        },
+        {
+            "binEnd": 4.9602,
+            "binStart": 3.9789,
+            "freq": 13
+        },
+        {
+            "binEnd": 5.9415,
+            "binStart": 4.9602,
+            "freq": 53
+        },
+        {
+            "binEnd": 6.9227,
+            "binStart": 5.9415,
+            "freq": 40
+        },
+        {
+            "binEnd": 7.9040,
+            "binStart": 6.9227,
+            "freq": 32
+        },
+        {
+            "binEnd": 8.8853,
+            "binStart": 7.9040,
+            "freq": 82
+        },
+        {
+            "binEnd": 9.8665,
+            "binStart": 8.8853,
+            "freq": 91
+        }
+    ]
